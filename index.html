@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⌨️ Typing Tracker</h1>
+        <p class="subtitle">Type the sentence below as fast and accurately as you can!</p>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="sentence-display" id="sentenceDisplay"></div>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-label">Progress</div>
+                <div class="stat-value" id="charCount">0/0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Accuracy</div>
+                <div class="stat-value" id="accuracy">100%</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Errors</div>
+                <div class="stat-value" id="errors">0</div>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="typingInput" 
+                placeholder="Start typing here..." 
+                autocomplete="off"
+            >
+            <div class="error-text" id="errorMsg"></div>
+        </div>
+
+        <div class="success-message" id="successMessage">
+            <div class="congrats">🎉 Congratulations! 🎉</div>
+            <div class="message-text">You've completed the typing challenge!</div>
+            <button onclick="resetGame()">Try Another Sentence</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
